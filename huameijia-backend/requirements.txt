@@ -1,0 +1,17 @@
+requests==2.26.0
+Werkzeug==2.3.7
+flask_cors==3.0.10
+dashscope==1.13.6
+openai==1.76.0
+numpy==2.2.5
+tenacity==9.1.2
+dotenv==0.9.9
+python-dotenv==1.1.0
+mysql-connector-python==9.3.0
+fastapi==0.115.12
+pyaudio==0.2.14
+websockets==15.0.1
+qrcode[pil]==8.2
+aliyun-python-sdk-core==2.16.0
+aliyun-python-sdk-dysmsapi==2.1.2
+redis==6.2.0
